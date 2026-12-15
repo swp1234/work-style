@@ -1,4 +1,4 @@
-const CACHE_NAME = 'work-style-v2';
+const CACHE_NAME = 'work-style-v2-viral1';
 const ASSETS = [
   '/work-style/',
   '/work-style/index.html',
